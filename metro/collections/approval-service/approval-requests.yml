@@ -1,0 +1,35 @@
+info:
+  name: approval-requests
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: http://127.0.0.1:39454/approval-requests
+  headers:
+    - name: Authorization
+      value: Bearer {{token}}
+  body:
+    type: json
+    data: |-
+      {
+        "application": "string",
+        "idempotencyKey": "string",
+        "workflowCode": "string",
+        "referenceType": "string",
+        "referenceId": "string",
+        "resourceVersion": "string",
+        "schemaVersion": "string",
+        "payload": {},
+        "workflowId": "string",
+        "previousRequestId": "string",
+        "makerId": "string"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

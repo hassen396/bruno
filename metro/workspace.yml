@@ -1,0 +1,14 @@
+opencollection: 1.0.0
+info:
+  name: "metro"
+  type: workspace
+
+collections:
+  - name: "approval-service"
+    path: "collections/approval-service"
+  - name: "random"
+    path: "collections/random"
+
+specs:
+
+docs: ''

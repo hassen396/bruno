@@ -1,0 +1,25 @@
+info:
+  name: Untitled
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: https://dev-apim.flyzagol.com:8251/metrobirrapprovalapi/2.0.1/tasks?status=PENDING
+  headers:
+    - name: X-Approval-Service
+      value: merchant-service
+    - name: Authorization
+      value: Bearer {{token}}
+  params:
+    - name: status
+      value: PENDING
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
